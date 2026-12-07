@@ -443,6 +443,8 @@
                     <data>AQAAAA==</data>
                     <key>framebuffer-patch-enable</key>
                     <data>AQAAAA==</data>
+                    <key>framebuffer-portcount</key>
+                    <data>AQAAAA==</data>
                     <key>framebuffer-stolenmem</key>
                     <data>AACwAw==</data>
                     <key>igfxfw</key>
