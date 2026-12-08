@@ -1630,7 +1630,7 @@
                     <key>Enabled</key>
                     <true/>
                     <key>HideVerbose</key>
-                    <false/>
+                    <true/>
                     <key>LoadEarly</key>
                     <false/>
                     <key>Path</key>
