@@ -3,7 +3,7 @@
 <plist version="1.0">
 <dict>
 	<key>BuildMachineOSBuild</key>
-	<string>24A335</string>
+	<string>25G342</string>
 	<key>CFBundleDevelopmentRegion</key>
 	<string>en</string>
 	<key>CFBundleExecutable</key>
@@ -13,33 +13,33 @@
 	<key>CFBundleInfoDictionaryVersion</key>
 	<string>6.0</string>
 	<key>CFBundleName</key>
-	<string>BigSurfaceSLB3</string>
+	<string>BigSurface</string>
 	<key>CFBundlePackageType</key>
 	<string>KEXT</string>
 	<key>CFBundleShortVersionString</key>
-	<string>1.3.0</string>
+	<string>1.2.0</string>
 	<key>CFBundleSupportedPlatforms</key>
 	<array>
 		<string>MacOSX</string>
 	</array>
 	<key>CFBundleVersion</key>
-	<string>1.3.0</string>
+	<string>1.2.0</string>
 	<key>DTCompiler</key>
 	<string>com.apple.compilers.llvm.clang.1_0</string>
 	<key>DTPlatformBuild</key>
-	<string>24A336</string>
+	<string>25C57</string>
 	<key>DTPlatformName</key>
 	<string>macosx</string>
 	<key>DTPlatformVersion</key>
-	<string>15.0</string>
+	<string>26.2</string>
 	<key>DTSDKBuild</key>
-	<string>24A336</string>
+	<string>25C57</string>
 	<key>DTSDKName</key>
-	<string>macosx15.0</string>
+	<string>macosx26.2</string>
 	<key>DTXcode</key>
-	<string>1600</string>
+	<string>2620</string>
 	<key>DTXcodeBuild</key>
-	<string>16A242d</string>
+	<string>17C52</string>
 	<key>IOKitPersonalities</key>
 	<dict>
 		<key>Surface Ambient Light Sensor</key>
@@ -92,6 +92,19 @@
 			<integer>400</integer>
 			<key>IOProviderClass</key>
 			<string>IOACPIPlatformDevice</string>
+		</dict>
+		<key>Surface Management Engine</key>
+		<dict>
+			<key>CFBundleIdentifier</key>
+			<string>com.xavier.BigSurface</string>
+			<key>IOClass</key>
+			<string>SurfaceManagementEngineDriver</string>
+			<key>IOPCIMatch</key>
+			<string>0x34e48086 0x9d3e8086</string>
+			<key>IOProbeScore</key>
+			<integer>400</integer>
+			<key>IOProviderClass</key>
+			<string>IOPCIDevice</string>
 		</dict>
 		<key>Surface Serial Hub</key>
 		<dict>
