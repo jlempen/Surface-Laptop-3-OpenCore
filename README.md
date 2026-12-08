@@ -15,13 +15,13 @@ macOS on the Microsoft Surface Laptop 3 thanks to [Acidanthera's OpenCore bootlo
 > If you wish to enable `FileVault` disk encryption in macOS Tahoe, [carefully read the section below](https://github.com/jlempen/Surface-Laptop-3-OpenCore/tree/main#fixing-filevault-when-upgrading-to-macos-tahoe).
 
 ## Latest News
-* (20261208) Replaced `BigSurfaceSLB3.kext` with the `BigSurfaceSLB3-2026.kext` fork by https://github.com/diarrhea3. This should eliminate the need for the cumbersome firmware downgrade!
-* (20261208) Add the [ForbiddenItlwm.kext](https://github.com/retropineaple/ForbiddenItlwm) to replace all AirportItlwm kexts for Tahoe, Sequoia and Tahoe. No need for root patches on Tahoe and Sequoia any more.
-* (20261208) Add the [IntelBTUnified.kext](https://github.com/laguillo/IntelBTUnified) to replace all Bluetooth related kexts
-* (20261208) The boot process and wake from hibernation is now much quicker thanks to a fix by https://github.com/dmedina0930
-* (20261208) Replaced the old `DisablePROCHOT.efi` driver with the new fork from https://github.com/Magniquick/DisablePROCHOT/releases
+* (20261208) Replaced `BigSurfaceSLB3.kext` with the `BigSurfaceSLB3-2026.kext` fork by [diarrhea3](https://github.com/diarrhea3). This should eliminate the need for a cumbersome firmware downgrade!
+* (20261208) Use [ForbiddenItlwm](https://github.com/retropineaple/ForbiddenItlwm) to replace all [AirportItlwm](https://github.com/OpenIntelWireless) kexts for Tahoe, Sequoia and Sonoma. No need for root patches on Tahoe and Sequoia any more!
+* (20261208) Use [IntelBTUnified](https://github.com/laguillo/IntelBTUnified) to replace all Bluetooth related kexts
+* (20261208) The boot process and wake from hibernation is now much quicker thanks to a fix by [dmedina0930](https://github.com/dmedina0930)
+* (20261208) Replaced the old `DisablePROCHOT.efi` driver with the new fork by [Magniquick](https://github.com/Magniquick/DisablePROCHOT/)
 * (20261208) Added the [SimpleHDA.kext](https://github.com/laobamac/SimpleHDA) which fixes audio without the need for root patches on macOS Tahoe
-* (20261208) Fixed the hissing audio after wake from hibernation with the new `AppleALC.kext` by https://github.com/dmedina0930
+* (20261208) Fixed the hissing audio after wake from hibernation with the new `AppleALC.kext` by [dmedina0930](https://github.com/dmedina0930)
 * (20260127) Added instructions to enable Wifi in the macOS Sequoia and Tahoe installer ([see section below](https://github.com/jlempen/Surface-Laptop-3-OpenCore/tree/main#enabling-the-intel-wireless-card-in-the-macos-sequoia-and-tahoe-installer)).
 * (20260111) Added the `apfs_aligned.efi` driver to fix `FileVault` when upgrading to macOS Tahoe ([see section below](https://github.com/jlempen/Surface-Laptop-3-OpenCore/tree/main#fixing-filevault-when-upgrading-to-macos-tahoe)).
 * (20260110) Added resources and instructions to enable `AirportItlwm.kext` and fix audio on macOS Tahoe ([see section below](https://github.com/jlempen/Surface-Laptop-3-OpenCore/tree/main?tab=readme-ov-file#enabling-the-intel-wireless-card-in-macos-sequoia-and-tahoe)).
