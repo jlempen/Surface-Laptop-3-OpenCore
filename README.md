@@ -12,7 +12,7 @@ macOS on the Microsoft Surface Laptop 3 thanks to [Acidanthera's OpenCore bootlo
 >
 > ### Fixing Bluetooth on macOS Ventura
 >
-> If you are running macOS Ventura with my latest EFI folder, please open your `config.plist` file with a plist editor, head over to the `NVRAM -> 7C436110-AB2A-4BBB-A880-FE41995C9F82` section and remove the `-ibtupatchoff` and `-btleadv` boot arguments from the `boot-args` line. Save the file, shut down and cold boot your SL3. Bluetooth should be working now in macOS Ventura.
+> If you are running macOS Ventura with my latest EFI folder, please open your `config.plist` file with a plist editor, head over to the `NVRAM -> 7C436110-AB2A-4BBB-A880-FE41995C9F82` section and delete the `-ibtupatchoff` and `-btleadv` boot arguments from the `boot-args` line. Save the file, shut down and cold boot your SL3. Bluetooth should be working now in macOS Ventura.
 > 
 > ### Installing or upgrading to macOS Tahoe
 > 
@@ -35,14 +35,6 @@ macOS on the Microsoft Surface Laptop 3 thanks to [Acidanthera's OpenCore bootlo
 * (20261208) Fixed the hissing audio after wake from hibernation with the new `AppleALC.kext` by [dmedina0930](https://github.com/dmedina0930)
 * (20260127) Added instructions to enable Wifi in the macOS Sequoia and Tahoe installer ([see section below](https://github.com/jlempen/Surface-Laptop-3-OpenCore/tree/main#enabling-the-intel-wireless-card-in-the-macos-sequoia-and-tahoe-installer)).
 * (20260111) Added the `apfs_aligned.efi` driver to fix `FileVault` when upgrading to macOS Tahoe ([see section below](https://github.com/jlempen/Surface-Laptop-3-OpenCore/tree/main#fixing-filevault-when-upgrading-to-macos-tahoe)).
-* (20260110) Added resources and instructions to enable `AirportItlwm.kext` and fix audio on macOS Tahoe ([see section below](https://github.com/jlempen/Surface-Laptop-3-OpenCore/tree/main?tab=readme-ov-file#enabling-the-intel-wireless-card-in-macos-sequoia-and-tahoe)).
-* (20260110) Fixing audio in macOS Tahoe ([see section below](https://github.com/jlempen/Surface-Laptop-3-OpenCore/tree/main#fixing-audio-on-macos-tahoe)).
-* (20251018) With the stuff merged today, macOS Tahoe 26.0.1 now installs (albeit with some flickering in the installer) and runs quite nicely.
-* (20251016) Added resources and instructions to enable the `AirportItlwm.kext` on macOS Sonoma
-* (20251016) Added the `DisableBDPROCHOT.efi` driver to fix the throttling issues
-* (20251011) Fixed issues with the firmware downgrade by adding the `--force` argument to the `fwupdmgr` command line
-* (20250901) Disabled the touchscreen to put an end to the dreaded overheating issues
-* (20250620) Fixed external displays over USB-C
 
 ## Software Specifications
 | Software         | Version                            |
