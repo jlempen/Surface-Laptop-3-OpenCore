@@ -21,6 +21,7 @@ macOS on the Microsoft Surface Laptop 3 thanks to [Acidanthera's OpenCore bootlo
 > If you wish to enable `FileVault` disk encryption in macOS Tahoe, [carefully read the section below](https://github.com/jlempen/Surface-Laptop-3-OpenCore/tree/main#fixing-filevault-when-upgrading-to-macos-tahoe).
 
 ## Latest News
+* (20251212) Disabled `igfxfw` and enabled `rps-control` in the DeviceProperties to fix screen tearing issues
 * (20261212) Replaced the `AirportItlwm-Ventura.kext` with the new `ForbiddenItlwm-Ventura.kext`
 * (20261211) This new EFI eliminates the need for a firmware downgrade! You may now install Windows normally and let it update the firmware of your SL3 to the latest available version, thank you very much [diarrhea3](https://github.com/diarrhea3) for your fantastic contribution to this repository!
 * (20261208) Replaced `BigSurfaceSLB3.kext` with the `BigSurfaceSLB3-2026.kext` fork by [diarrhea3](https://github.com/diarrhea3). This should eliminate the need for a cumbersome firmware downgrade!
