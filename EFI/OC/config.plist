@@ -405,12 +405,12 @@
                 <dict>
                     <key>#AAPL,slot-name</key>
                     <string>Internal@0,2,0</string>
+                    <key>#igfxfw</key>
+                    <data>AgAAAA==</data>
                     <key>#igfxpavp</key>
                     <data>AQAAAA==</data>
                     <key>#pci-aspm-default</key>
                     <data>AgAAAA==</data>
-                    <key>#rps-control</key>
-                    <data>AQAAAA==</data>
                     <key>AAPL,GfxYTile</key>
                     <data>AQAAAA==</data>
                     <key>AAPL,ig-platform-id</key>
@@ -447,10 +447,10 @@
                     <data>AQAAAA==</data>
                     <key>framebuffer-stolenmem</key>
                     <data>AACwAw==</data>
-                    <key>igfxfw</key>
-                    <data>AgAAAA==</data>
                     <key>model</key>
                     <string>Intel Iris Plus Graphics G7</string>
+                    <key>rps-control</key>
+                    <data>AQAAAA==</data>
                 </dict>
                 <key>PciRoot(0x0)/Pci(0x4,0x0)</key>
                 <dict>
