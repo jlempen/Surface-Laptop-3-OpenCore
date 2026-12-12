@@ -262,9 +262,9 @@ Follow the nice instructions [on Jac Timms' website](https://www.ichi.co.uk/blog
 </details>
 
 <details>
-  <summary>Installing the IPTSDaemon to enable the touchscreen</summary>
+  <summary>Installing the IPTSDaemon to enable multi-touch gestures on the touchscreen</summary>
   
-## Installing the IPTSDaemon to enable the touchscreen
+## Installing the IPTSDaemon to to enable multi-touch gestures on the touchscreen
 The [IPTSDaemon](https://github.com/Xiashangning/IPTSDaemon) is a tool made by the author of BigSurface [Xiashangning](https://github.com/Xiashangning). It enables the touchscreen on Surface devices running macOS.
 
 1. Download the [IPTSDaemon](https://github.com/jlempen/Surface-Book-3-OpenCore/blob/main/Tools/IPTSDaemon.zip)
@@ -273,7 +273,7 @@ The [IPTSDaemon](https://github.com/Xiashangning/IPTSDaemon) is a tool made by t
 ```
 cd /Downloads/IPTSDaemon/IPTSDaemon
 ```
-4. Run the `install_daemon.sh` file:
+4. Run the `install_daemon.sh` script:
 ```
 sudo bash install_daemon.sh
 ```
@@ -292,6 +292,27 @@ Perhaps you'll need to repeat this a few times, as the popup window appearing fo
 You may now verify that the multitouch gestures are working on your touchscreen by playing around with the standard macOS multitouch gestures you're used to on your trackpad, but the same gestures now work on the touchscreen as well :-)
 
 These instructions are confirmed working on SL3 and SB3 running macOS Ventura and Sonoma. On macOS Sequoia, the procedure is pretty much similar, but there won't be a "Show in Finder" button in the popup window. To open the dylib files, you'll have to go to the `System Settings` -> `Privacy and Security` -> `Security` section and open the files from there.
+</details>
+
+<details>
+  <summary>Disabling the touchscreen in macOS</summary>
+  
+## Disabling the touchscreen in macOS
+Some users report throttling and overheating issues related to the touchscreen driver. To disable the touchscreen entirely in macOS, locate the `BigSurfaceSLB3-2025.kext` in the `EFI/OC/Kexts` folder, then right click on the kext and select `Show package contents`, open the `Contents` folder and open the `Info.plist` file with a plist editor. Now simply delete the `Surface Management Engine` key in the `IOKitPersonalities` section of the file. Save the file and reboot.
+
+If you installed the `IPTSDaemon` helper tool for the touchscreen, you should uninstall it as well:
+
+1. Download the [IPTSDaemon](https://github.com/jlempen/Surface-Book-3-OpenCore/blob/main/Tools/IPTSDaemon.zip)
+2. Unzip the downloaded file
+3. Open a `Terminal` and navigate to the `IPTSDaemon` folder:
+```
+cd /Downloads/IPTSDaemon/IPTSDaemon
+```
+4. Run the `uninstall_daemon.sh` script:
+```
+sudo bash uninstall_daemon.sh
+```
+Enter your password to uninstall the daemon and config files and you're done.
 </details>
 
 <details>
