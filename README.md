@@ -10,10 +10,6 @@ macOS on the Microsoft Surface Laptop 3 thanks to [Acidanthera's OpenCore bootlo
 >
 > To roll back the root patches, open the `OCLP-Mod` app, click on the upper right option (the same button used to apply the root patches) and wait for the process to complete. Now you may reboot your SL3 with the latest and greatest EFI folder downloaded from this repository. Once everything is confirmed working, you can uninstall the `OCLP-Mod` app with the [official uninstaller](https://github.com/laobamac/OCLP-Mod/releases/download/3.1.9/OCLP-Mod-Uninstaller.pkg).
 >
-> ### Fixing Bluetooth on macOS Ventura
->
-> If you are running macOS Ventura with my latest EFI folder, please open your `config.plist` file with a plist editor, head over to the `NVRAM -> 7C436110-AB2A-4BBB-A880-FE41995C9F82` section and delete the `-ibtupatchoff` and `-btleadv` boot arguments from the `boot-args` line. Save the file, shut down and cold boot your SL3. Bluetooth should be working now in macOS Ventura.
-> 
 > ### Installing or upgrading to macOS Tahoe
 > 
 > When  <ins>**upgrading**</ins> your existing installation to macOS Tahoe, you <ins>**MUST**</ins> log out of your `Apple Account` (iCloud) before proceeding with the upgrade. Furthermore make sure you <ins>**DESELECT**</ins> the option to enable `FileVault` disk encryption in the installer and do not sign into your `Apple Account` (iCloud) until the installer is done and you reach the desktop. Failing to do so will eventually encrypt your disk and prevent you from unlocking your disk with your password on restart.
