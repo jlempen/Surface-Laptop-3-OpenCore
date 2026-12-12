@@ -5,21 +5,21 @@
 	<key>CFBundleExecutable</key>
 	<string>BTLEAdvFixup</string>
 	<key>CFBundleIdentifier</key>
-	<string>org.forbiddenitlwm.BTLEAdvFixup</string>
+	<string>com.retropineaple.BTLEAdvFixup</string>
 	<key>CFBundleName</key>
 	<string>BTLEAdvFixup</string>
 	<key>CFBundlePackageType</key>
 	<string>KEXT</string>
 	<key>CFBundleShortVersionString</key>
-	<string>0.9.12</string>
+	<string>0.9.13</string>
 	<key>CFBundleVersion</key>
-	<string>0.9.12</string>
+	<string>0.9.13</string>
 	<key>IOKitPersonalities</key>
 	<dict>
-		<key>org.forbiddenitlwm.BTLEAdvFixup</key>
+		<key>com.retropineaple.BTLEAdvFixup</key>
 		<dict>
 			<key>CFBundleIdentifier</key>
-			<string>org.forbiddenitlwm.BTLEAdvFixup</string>
+			<string>com.retropineaple.BTLEAdvFixup</string>
 			<key>IOClass</key>
 			<string>BTLEAdvFixup</string>
 			<key>IOMatchCategory</key>
@@ -31,7 +31,7 @@
 		</dict>
 	</dict>
 	<key>OSBundleCompatibleVersion</key>
-	<string>0.9.12</string>
+	<string>0.9.13</string>
 	<key>OSBundleLibraries</key>
 	<dict>
 		<key>as.vit9696.Lilu</key>

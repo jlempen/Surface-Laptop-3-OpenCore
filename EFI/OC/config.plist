@@ -596,7 +596,7 @@
                     <key>BundlePath</key>
                     <string>BTLEAdvFixup-Tahoe.kext</string>
                     <key>Comment</key>
-                    <string>V0.9.12</string>
+                    <string>V0.9.13</string>
                     <key>Enabled</key>
                     <true/>
                     <key>ExecutablePath</key>
@@ -614,7 +614,7 @@
                     <key>BundlePath</key>
                     <string>BTLEAdvFixup-Sequoia.kext</string>
                     <key>Comment</key>
-                    <string>V0.9.12</string>
+                    <string>V0.9.13</string>
                     <key>Enabled</key>
                     <true/>
                     <key>ExecutablePath</key>
@@ -632,7 +632,7 @@
                     <key>BundlePath</key>
                     <string>BTLEAdvFixup-Sonoma.kext</string>
                     <key>Comment</key>
-                    <string>V0.9.12</string>
+                    <string>V0.9.13</string>
                     <key>Enabled</key>
                     <true/>
                     <key>ExecutablePath</key>
